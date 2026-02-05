@@ -1,0 +1,12 @@
+a {
+    text-transform: uppercase;
+}
+
+footer a {
+    font-style: oblique;
+    color: brown;
+}
+
+a.test {
+    text-transform: lowercase;
+}
